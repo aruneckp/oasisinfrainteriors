@@ -2,7 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2a0d2c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M4 20 20 6l16 14v14H4z' fill='%236d2271'/%3E%3Cpath d='M14 34V24h12v10' fill='%23d9a521'/%3E%3C/svg%3E">
 <title>Oasis Infra & Interiors | Home Interior Designers in Tirupati</title>
 <meta name="description" content="Oasis Infra & Interiors, Tirupati: modular kitchens, TV units, wardrobes, false ceilings, wooden flooring, glass and civil works. Free site visit. Call +91 94945 98498.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5/700.css">
@@ -12,14 +14,15 @@
 <style>
 :root{--plum:#6d2271;--plum-d:#2a0d2c;--gold:#d9a521;--gold-l:#f6e6b8;--ink:#1d1a1f;--muted:#6e6873;--cream:#faf6ef;--line:#ebe3d6;--r:18px}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{-webkit-tap-highlight-color:transparent;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;-webkit-font-smoothing:antialiased}
 h1,h2,h3.serif{font-family:"Playfair Display",Georgia,serif;font-weight:700;letter-spacing:-.3px}
 img,video{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1180px;margin:auto;padding:0 22px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:50px;font-weight:600;border:0;cursor:pointer;font-size:1rem;font-family:inherit;transition:transform .2s,box-shadow .2s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+@media(hover:hover){.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}}
+.btn:active{transform:scale(.97)}
 .btn-gold{background:var(--gold);color:#1d1a1f}
 .btn-plum{background:var(--plum);color:#fff}
 .btn-ghost{border:1.5px solid rgba(255,255,255,.7);color:#fff;background:rgba(255,255,255,.06)}
@@ -37,6 +40,14 @@ header.solid .logo{color:var(--plum)}
 header.solid .links{color:var(--ink)}
 .links a:hover{color:var(--gold)}
 .navcta{padding:10px 20px;font-size:.9rem}
+.burger{display:none;width:44px;height:44px;border:0;background:transparent;cursor:pointer;color:#fff;position:relative;z-index:2}
+header.solid .burger,header.open .burger{color:var(--ink)}
+.burger i,.burger i:before,.burger i:after{position:absolute;left:11px;width:22px;height:2px;background:currentColor;border-radius:2px;transition:.25s;content:""}
+.burger i{top:21px}.burger i:before{top:-7px;left:0}.burger i:after{top:7px;left:0}
+header.open .burger i{background:transparent}
+header.open .burger i:before{top:0;transform:rotate(45deg)}
+header.open .burger i:after{top:0;transform:rotate(-45deg)}
+.mnav{display:none}
 
 /* hero */
 .hero{position:relative;height:100vh;min-height:620px;color:#fff;overflow:hidden;display:flex;align-items:flex-end}
@@ -72,7 +83,7 @@ section{padding:96px 0}
 .rooms{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:16px}
 .room{position:relative;border-radius:var(--r);overflow:hidden;color:#fff;cursor:pointer}
 .room img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
-.room:hover img{transform:scale(1.07)}
+@media(hover:hover){.room:hover img{transform:scale(1.07)}}
 .room:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(0,0,0,.75))}
 .room .t{position:absolute;left:20px;bottom:18px;z-index:2}
 .room h3{font-family:"Playfair Display",serif;font-size:1.35rem}
@@ -83,7 +94,7 @@ section{padding:96px 0}
 /* services */
 .svcs{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
 .svc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px 18px;text-align:center;transition:.25s}
-.svc:hover{border-color:var(--gold);transform:translateY(-4px);box-shadow:0 14px 30px rgba(109,34,113,.08)}
+@media(hover:hover){.svc:hover{border-color:var(--gold);transform:translateY(-4px);box-shadow:0 14px 30px rgba(109,34,113,.08)}}
 .svc .ic{width:56px;height:56px;margin:0 auto 12px;border-radius:50%;background:var(--cream);display:grid;place-items:center;font-size:1.6rem}
 .svc h3{font-size:.98rem;margin-bottom:4px}
 .svc p{font-size:.82rem;color:var(--muted)}
@@ -94,8 +105,8 @@ section{padding:96px 0}
 .filters button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
 .gallery{columns:3 300px;column-gap:16px}
 .gallery figure{break-inside:avoid;margin-bottom:16px;border-radius:var(--r);overflow:hidden;position:relative;cursor:zoom-in;background:#e9e2d6}
-.gallery img{width:100%;transition:transform .5s}
-.gallery figure:hover img{transform:scale(1.05)}
+.gallery img{width:100%;height:auto;transition:transform .5s}
+@media(hover:hover){.gallery figure:hover img{transform:scale(1.05)}}
 .gallery figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.94);color:var(--ink);font-weight:600;font-size:.82rem;padding:6px 12px;border-radius:30px}
 
 /* videos */
@@ -175,6 +186,8 @@ details p{padding:0 0 18px;color:var(--muted)}
 
 /* contact */
 .contact{display:grid;grid-template-columns:1.1fr 1fr;gap:26px}
+.contact>*{min-width:0}
+.row b{overflow-wrap:anywhere}
 .card{background:#fff;border-radius:22px;padding:34px;border:1px solid var(--line)}
 .card h3{font-size:1.4rem;font-family:"Playfair Display",serif}
 .card .role{color:var(--muted);font-size:.9rem;margin-bottom:12px}
@@ -196,7 +209,7 @@ footer .copy{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;text-al
 .mbar{display:none}
 .lb{position:fixed;inset:0;background:rgba(10,5,12,.94);display:none;align-items:center;justify-content:center;z-index:100}
 .lb.on{display:flex}
-.lb img{max-height:86vh;max-width:92vw;border-radius:12px}
+.lb img{max-height:86vh;max-width:92vw;border-radius:12px;touch-action:pan-y}
 .lb button{position:absolute;background:rgba(255,255,255,.12);border:0;color:#fff;width:50px;height:50px;border-radius:50%;font-size:1.6rem;cursor:pointer}
 .lb .x{top:18px;right:18px}.lb .pv{left:18px;top:50%}.lb .nx{right:18px;top:50%}
 .lb .cap{position:absolute;bottom:22px;color:#fff;font-weight:600}
@@ -212,12 +225,34 @@ footer .copy{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;text-al
 @media(max-width:760px){
  section{padding:68px 0}
  .links,.navcta{display:none}
- .hero{min-height:560px;height:92vh}
+ .nav{height:64px}
+ html{scroll-padding-top:68px}
+ .burger{display:block;order:-1;margin-left:-10px}
+ .nav{justify-content:flex-start;gap:6px}
+ header.open{background:#fff;box-shadow:0 2px 20px rgba(0,0,0,.07)}
+ header.open .logo{color:var(--plum)}
+ .mnav{display:block;position:fixed;top:64px;left:0;right:0;background:#fff;padding:8px 22px 22px;box-shadow:0 20px 30px rgba(0,0,0,.12);transform:translateY(-12px);opacity:0;visibility:hidden;transition:.25s}
+ header.open .mnav{transform:none;opacity:1;visibility:visible}
+ .mnav a{display:block;padding:14px 0;font-weight:600;font-size:1.05rem;border-bottom:1px solid var(--line)}
+ .mnav .btn{display:flex;margin-top:18px;border:0}
+ .hero{min-height:560px;height:92vh;height:92svh}
+ .hero p{font-size:1rem}
+ .cta .btn{flex:1 1 auto}
+ .h{margin-bottom:32px}
+ .gallery{columns:2;column-gap:10px}
+ .gallery figure{margin-bottom:10px;border-radius:14px}
+ .gallery figcaption{left:6px;right:6px;bottom:6px;font-size:.7rem;padding:4px 8px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .filters{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;margin:0 -22px 22px;padding:0 22px;scrollbar-width:none}
+ .filters::-webkit-scrollbar{display:none}
+ .filters button{flex:none}
+ .lb .pv,.lb .nx{top:auto;bottom:18px}
+ .lb .cap{bottom:30px}
  .hero .wrap{padding-bottom:50px}
  .svcs,.finish{grid-template-columns:repeat(2,1fr)}
  .rooms{grid-auto-rows:170px}
  .room.big{grid-column:span 2;grid-row:span 1}
  .room h3{font-size:1.05rem}.room span{font-size:.75rem}.room .t{left:14px;bottom:12px}
+ .svcs{gap:10px}
  .svc{padding:16px 10px}.svc .ic{width:44px;height:44px;font-size:1.3rem;margin-bottom:8px}
  .finish{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
  .fin{flex:0 0 62%;scroll-snap-align:start}
@@ -230,11 +265,11 @@ footer .copy{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;text-al
  .pts{grid-template-columns:1fr}
  footer .g{grid-template-columns:1fr}
  .fab{display:none}
- .mbar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;box-shadow:0 -4px 20px rgba(0,0,0,.12)}
+ .mbar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;box-shadow:0 -4px 20px rgba(0,0,0,.12);padding-bottom:env(safe-area-inset-bottom)}
  .mbar a{padding:12px 4px;text-align:center;font-size:.8rem;font-weight:600;display:flex;flex-direction:column;align-items:center;gap:2px}
  .mbar a:nth-child(2){background:#1fae54;color:#fff}
  .mbar a:nth-child(3){background:var(--plum);color:#fff}
- footer{padding-bottom:90px}
+ footer{padding-bottom:calc(90px + env(safe-area-inset-bottom))}
 }
 </style>
 </head>
@@ -247,7 +282,10 @@ footer .copy{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;text-al
   </a>
   <nav class="links"><a href="#rooms">Designs</a><a href="#work">Projects</a><a href="#videos">Videos</a><a href="#process">How it works</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
   <a class="btn btn-gold navcta" href="#estimate">Free Estimate</a>
-</div></header>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i></button>
+</div>
+<nav class="mnav" id="mnav"><a href="#rooms">Designs</a><a href="#work">Projects</a><a href="#videos">Video tours</a><a href="#process">How it works</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a class="btn btn-gold" href="#estimate">Get Free Estimate →</a></nav>
+</header>
 
 <section class="hero" id="top" style="padding:0">
   <div class="slide on" style="background-image:url(img/10.jpg)"></div>
@@ -306,21 +344,21 @@ footer .copy{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;text-al
     <button class="on" data-f="all">All</button><button data-f="tv">Living & TV</button><button data-f="kitchen">Kitchens</button><button data-f="bedroom">Bedrooms</button><button data-f="ceiling">Ceilings</button>
   </div>
   <div class="gallery" id="gallery">
-    <figure data-c="tv"><img loading="lazy" src="img/10.jpg" alt=""><figcaption>Marble-finish TV wall</figcaption></figure>
-    <figure data-c="kitchen"><img loading="lazy" src="img/6.jpg" alt=""><figcaption>Glossy island kitchen</figcaption></figure>
-    <figure data-c="bedroom"><img loading="lazy" src="img/3.jpg" alt=""><figcaption>Wardrobe with loft</figcaption></figure>
-    <figure data-c="ceiling"><img loading="lazy" src="img/14.jpg" alt=""><figcaption>Spiral cove ceiling</figcaption></figure>
-    <figure data-c="tv"><img loading="lazy" src="img/8.jpg" alt=""><figcaption>Wooden louver TV unit</figcaption></figure>
-    <figure data-c="bedroom"><img loading="lazy" src="img/1.jpg" alt=""><figcaption>Bed with lit headboard</figcaption></figure>
-    <figure data-c="tv"><img loading="lazy" src="img/2.jpg" alt=""><figcaption>Partition & display</figcaption></figure>
-    <figure data-c="kitchen"><img loading="lazy" src="img/15.jpg" alt=""><figcaption>Acrylic kitchen</figcaption></figure>
-    <figure data-c="ceiling"><img loading="lazy" src="img/9.jpg" alt=""><figcaption>PVC wood ceiling</figcaption></figure>
-    <figure data-c="tv"><img loading="lazy" src="img/7.jpg" alt=""><figcaption>Wood & stone TV unit</figcaption></figure>
-    <figure data-c="tv"><img loading="lazy" src="img/12.jpg" alt=""><figcaption>Living room makeover</figcaption></figure>
-    <figure data-c="ceiling"><img loading="lazy" src="img/16.jpg" alt=""><figcaption>RGB light ceiling</figcaption></figure>
-    <figure data-c="tv"><img loading="lazy" src="img/5.jpg" alt=""><figcaption>White marble TV unit</figcaption></figure>
-    <figure data-c="bedroom"><img loading="lazy" src="img/13.jpg" alt=""><figcaption>Bedroom wall panel</figcaption></figure>
-    <figure data-c="kitchen"><img loading="lazy" src="img/11.jpg" alt=""><figcaption>Kitchen quality check</figcaption></figure>
+    <figure data-c="tv"><img loading="lazy" src="img/10.jpg" width="1200" height="1600" alt=""><figcaption>Marble-finish TV wall</figcaption></figure>
+    <figure data-c="kitchen"><img loading="lazy" src="img/6.jpg" width="720" height="901" alt=""><figcaption>Glossy island kitchen</figcaption></figure>
+    <figure data-c="bedroom"><img loading="lazy" src="img/3.jpg" width="1080" height="1440" alt=""><figcaption>Wardrobe with loft</figcaption></figure>
+    <figure data-c="ceiling"><img loading="lazy" src="img/14.jpg" width="736" height="552" alt=""><figcaption>Spiral cove ceiling</figcaption></figure>
+    <figure data-c="tv"><img loading="lazy" src="img/8.jpg" width="736" height="981" alt=""><figcaption>Wooden louver TV unit</figcaption></figure>
+    <figure data-c="bedroom"><img loading="lazy" src="img/1.jpg" width="1032" height="774" alt=""><figcaption>Bed with lit headboard</figcaption></figure>
+    <figure data-c="tv"><img loading="lazy" src="img/2.jpg" width="1080" height="1920" alt=""><figcaption>Partition & display</figcaption></figure>
+    <figure data-c="kitchen"><img loading="lazy" src="img/15.jpg" width="1200" height="1600" alt=""><figcaption>Acrylic kitchen</figcaption></figure>
+    <figure data-c="ceiling"><img loading="lazy" src="img/9.jpg" width="1080" height="1920" alt=""><figcaption>PVC wood ceiling</figcaption></figure>
+    <figure data-c="tv"><img loading="lazy" src="img/7.jpg" width="1080" height="810" alt=""><figcaption>Wood & stone TV unit</figcaption></figure>
+    <figure data-c="tv"><img loading="lazy" src="img/12.jpg" width="1600" height="1200" alt=""><figcaption>Living room makeover</figcaption></figure>
+    <figure data-c="ceiling"><img loading="lazy" src="img/16.jpg" width="736" height="414" alt=""><figcaption>RGB light ceiling</figcaption></figure>
+    <figure data-c="tv"><img loading="lazy" src="img/5.jpg" width="676" height="1201" alt=""><figcaption>White marble TV unit</figcaption></figure>
+    <figure data-c="bedroom"><img loading="lazy" src="img/13.jpg" width="1200" height="1600" alt=""><figcaption>Bedroom wall panel</figcaption></figure>
+    <figure data-c="kitchen"><img loading="lazy" src="img/11.jpg" width="1200" height="1600" alt=""><figcaption>Kitchen quality check</figcaption></figure>
   </div>
 </div></section>
 
@@ -463,7 +501,11 @@ footer .copy{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;text-al
 document.getElementById('yr').textContent=new Date().getFullYear();
 // header
 const hdr=document.getElementById('hdr');
-const onS=()=>hdr.classList.toggle('solid',scrollY>40);addEventListener('scroll',onS);onS();
+const onS=()=>hdr.classList.toggle('solid',scrollY>40);addEventListener('scroll',onS,{passive:true});onS();
+const bg=document.getElementById('burger');
+function menu(o){hdr.classList.toggle('open',o);bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'Close menu':'Open menu')}
+bg.onclick=()=>menu(!hdr.classList.contains('open'));
+document.getElementById('mnav').onclick=e=>{if(e.target.closest('a'))menu(false)};
 // hero slider
 const sl=[...document.querySelectorAll('.slide')],dt=[...document.querySelectorAll('#dots i')];let si=0,timer;
 function show(i){sl[si].classList.remove('on');dt[si].classList.remove('on');si=i;sl[si].classList.add('on');dt[si].classList.add('on')}
@@ -477,12 +519,14 @@ document.querySelectorAll('.room').forEach(r=>r.onclick=()=>{filt(r.dataset.go);
 // lightbox
 const lb=document.getElementById('lb'),li=lb.querySelector('img'),cap=lb.querySelector('.cap');let cur=0;
 const vis=()=>figs.filter(f=>f.style.display!=='none');
-function open(i){const v=vis();cur=(i+v.length)%v.length;li.src=v[cur].querySelector('img').src;cap.textContent=v[cur].querySelector('figcaption').textContent;lb.classList.add('on')}
-figs.forEach(f=>f.onclick=()=>open(vis().indexOf(f)));
-lb.querySelector('.pv').onclick=e=>{e.stopPropagation();open(cur-1)};
-lb.querySelector('.nx').onclick=e=>{e.stopPropagation();open(cur+1)};
+function openLb(i){const v=vis();cur=(i+v.length)%v.length;li.src=v[cur].querySelector('img').src;cap.textContent=v[cur].querySelector('figcaption').textContent;lb.classList.add('on')}
+figs.forEach(f=>f.onclick=()=>openLb(vis().indexOf(f)));
+lb.querySelector('.pv').onclick=e=>{e.stopPropagation();openLb(cur-1)};
+lb.querySelector('.nx').onclick=e=>{e.stopPropagation();openLb(cur+1)};
+let tx=0;lb.addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});
+lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)openLb(cur+(d<0?1:-1))},{passive:true});
 lb.onclick=e=>{if(e.target===lb||e.target.classList.contains('x'))lb.classList.remove('on')};
-addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')open(cur-1);if(e.key==='ArrowRight')open(cur+1)});
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')openLb(cur-1);if(e.key==='ArrowRight')openLb(cur+1)});
 // videos
 document.querySelectorAll('.vcard').forEach(c=>c.onclick=()=>{if(c.querySelector('video'))return;c.innerHTML=`<video src="${c.dataset.v}" controls autoplay playsinline></video>`});
 // estimate form
