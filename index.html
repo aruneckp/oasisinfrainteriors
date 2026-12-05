@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oasis Infra & Interiors | Home Interior Designers in Tirupati</title>
+<meta name="description" content="Oasis Infra & Interiors, Tirupati: modular kitchens, TV units, wardrobes, false ceilings, wooden flooring, glass and civil works. Free site visit. Call +91 94945 98498.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/800.css">
+<style>
+:root{--plum:#6d2271;--plum-d:#2a0d2c;--gold:#d9a521;--gold-l:#f6e6b8;--ink:#1d1a1f;--muted:#6e6873;--cream:#faf6ef;--line:#ebe3d6;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3.serif{font-family:"Playfair Display",Georgia,serif;font-weight:700;letter-spacing:-.3px}
+img,video{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:50px;font-weight:600;border:0;cursor:pointer;font-size:1rem;font-family:inherit;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.btn-gold{background:var(--gold);color:#1d1a1f}
+.btn-plum{background:var(--plum);color:#fff}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.7);color:#fff;background:rgba(255,255,255,.06)}
+.btn-wa{background:#1fae54;color:#fff}
+
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,box-shadow .3s}
+header.solid{background:rgba(255,255,255,.97);box-shadow:0 2px 20px rgba(0,0,0,.07)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;letter-spacing:.5px;line-height:1.1}
+.logo svg{flex:none}
+.logo small{display:block;font-weight:600;font-size:.68rem;letter-spacing:2.5px;opacity:.8}
+header.solid .logo{color:var(--plum)}
+.links{display:flex;gap:28px;color:#fff;font-weight:600;font-size:.93rem}
+header.solid .links{color:var(--ink)}
+.links a:hover{color:var(--gold)}
+.navcta{padding:10px 20px;font-size:.9rem}
+
+/* hero */
+.hero{position:relative;height:100vh;min-height:620px;color:#fff;overflow:hidden;display:flex;align-items:flex-end}
+.slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.08);transition:opacity 1.4s ease,transform 7s ease}
+.slide.on{opacity:1;transform:scale(1)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,5,22,.55) 0%,rgba(20,5,22,.25) 35%,rgba(20,5,22,.88) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:70px;width:100%}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--gold-l)}
+.eyebrow:before{content:"";width:28px;height:2px;background:var(--gold)}
+.hero h1{font-size:clamp(2.3rem,6vw,4.4rem);line-height:1.08;max-width:780px;margin:14px 0}
+.hero h1 em{color:var(--gold);font-style:italic}
+.hero p{font-size:1.12rem;max-width:560px;opacity:.9;margin-bottom:28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.dots{display:flex;gap:8px;margin-top:34px}
+.dots i{width:28px;height:3px;background:rgba(255,255,255,.35);border-radius:3px;cursor:pointer}
+.dots i.on{background:var(--gold)}
+
+/* trust strip */
+.trust{background:#fff;border-bottom:1px solid var(--line)}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:26px 22px}
+.trust div{display:flex;gap:12px;align-items:center;font-size:.9rem;color:var(--muted)}
+.trust b{display:block;color:var(--ink);font-size:1rem}
+.trust .ic{width:44px;height:44px;border-radius:12px;background:var(--gold-l);display:grid;place-items:center;font-size:1.25rem;flex:none}
+
+section{padding:96px 0}
+.h{max-width:640px;margin:0 auto 48px;text-align:center}
+.h .eyebrow{color:var(--plum)}
+.h .eyebrow:before{background:var(--plum)}
+.h h2{font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.15;margin:10px 0 12px}
+.h p{color:var(--muted)}
+
+/* rooms */
+.rooms{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:16px}
+.room{position:relative;border-radius:var(--r);overflow:hidden;color:#fff;cursor:pointer}
+.room img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.room:hover img{transform:scale(1.07)}
+.room:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(0,0,0,.75))}
+.room .t{position:absolute;left:20px;bottom:18px;z-index:2}
+.room h3{font-family:"Playfair Display",serif;font-size:1.35rem}
+.room span{font-size:.85rem;opacity:.85}
+.room.big{grid-column:span 2;grid-row:span 2}
+.room.wide{grid-column:span 2}
+
+/* services */
+.svcs{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px 18px;text-align:center;transition:.25s}
+.svc:hover{border-color:var(--gold);transform:translateY(-4px);box-shadow:0 14px 30px rgba(109,34,113,.08)}
+.svc .ic{width:56px;height:56px;margin:0 auto 12px;border-radius:50%;background:var(--cream);display:grid;place-items:center;font-size:1.6rem}
+.svc h3{font-size:.98rem;margin-bottom:4px}
+.svc p{font-size:.82rem;color:var(--muted)}
+
+/* portfolio */
+.filters{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:30px}
+.filters button{border:1px solid var(--line);background:#fff;padding:9px 20px;border-radius:40px;cursor:pointer;font:600 .88rem Inter,sans-serif;color:var(--ink)}
+.filters button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.gallery{columns:3 300px;column-gap:16px}
+.gallery figure{break-inside:avoid;margin-bottom:16px;border-radius:var(--r);overflow:hidden;position:relative;cursor:zoom-in;background:#e9e2d6}
+.gallery img{width:100%;transition:transform .5s}
+.gallery figure:hover img{transform:scale(1.05)}
+.gallery figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.94);color:var(--ink);font-weight:600;font-size:.82rem;padding:6px 12px;border-radius:30px}
+
+/* videos */
+.dark{background:var(--plum-d);color:#fff}
+.dark .h .eyebrow{color:var(--gold-l)}
+.dark .h .eyebrow:before{background:var(--gold)}
+.dark .h p{color:#d9c9db}
+.videos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.vcard{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:9/16;background:#000;cursor:pointer}
+.vcard img,.vcard video{width:100%;height:100%;object-fit:cover}
+.vcard .play{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(transparent 50%,rgba(0,0,0,.6))}
+.vcard .play b{width:66px;height:66px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;color:var(--plum);font-size:1.5rem;padding-left:5px;box-shadow:0 0 0 10px rgba(255,255,255,.2)}
+.vcard .lbl{position:absolute;left:16px;bottom:14px;font-weight:600;font-size:.9rem}
+
+/* finishes */
+.finish{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.fin{border-radius:var(--r);overflow:hidden;background:#fff;border:1px solid var(--line)}
+.fin .sw{height:110px}
+.fin div:last-child{padding:14px 16px}
+.fin h3{font-size:.95rem}
+.fin p{font-size:.8rem;color:var(--muted)}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;position:relative}
+.steps:before{content:"";position:absolute;top:30px;left:12%;right:12%;height:2px;background:repeating-linear-gradient(90deg,var(--gold) 0 8px,transparent 8px 16px)}
+.step{text-align:center;position:relative}
+.step .n{width:62px;height:62px;border-radius:50%;background:var(--plum);color:#fff;display:grid;place-items:center;font-weight:800;font-size:1.3rem;margin:0 auto 16px;border:5px solid var(--cream);box-shadow:0 0 0 2px var(--gold)}
+.step h3{font-size:1.05rem;margin-bottom:6px}
+.step p{font-size:.9rem;color:var(--muted)}
+
+/* estimate */
+.est{display:grid;grid-template-columns:1fr 1.1fr;border-radius:26px;overflow:hidden;background:#fff;box-shadow:0 30px 60px rgba(42,13,44,.12)}
+.est .side{background:linear-gradient(160deg,rgba(42,13,44,.9),rgba(109,34,113,.85)),url(img/6.jpg) center/cover;color:#fff;padding:48px}
+.est .side h2{font-size:2.1rem;line-height:1.15;margin:12px 0}
+.est .side ul{list-style:none;margin-top:22px}
+.est .side li{padding:7px 0;opacity:.92}
+.est .side li:before{content:"✓";color:var(--gold);font-weight:800;margin-right:10px}
+.est form{padding:44px}
+.q{margin-bottom:20px}
+.q>label{display:block;font-weight:600;font-size:.9rem;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input{display:none}
+.chips label{border:1.5px solid var(--line);border-radius:40px;padding:8px 16px;font-size:.88rem;cursor:pointer;user-select:none}
+.chips input:checked+label{border-color:var(--plum);background:#f6ecf6;color:var(--plum);font-weight:600}
+.est input[type=text],.est input[type=tel]{width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;font:inherit}
+.est input:focus{outline:none;border-color:var(--plum)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.est .btn{width:100%;margin-top:6px}
+.note{font-size:.78rem;color:var(--muted);text-align:center;margin-top:10px}
+
+/* why */
+.why{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.why .pic{position:relative}
+.why .pic img{border-radius:24px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.why .badge{position:absolute;right:-18px;bottom:-22px;background:var(--gold);color:var(--ink);border-radius:18px;padding:18px 22px;font-weight:800;box-shadow:0 14px 30px rgba(0,0,0,.15)}
+.why .badge small{display:block;font-weight:600;font-size:.78rem}
+.why h2{font-size:clamp(1.8rem,3.5vw,2.5rem);line-height:1.15;margin:10px 0 18px}
+.pts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.pt{background:#fff;border-radius:14px;padding:16px;border:1px solid var(--line)}
+.pt b{display:block;margin-bottom:2px}
+.pt span{font-size:.85rem;color:var(--muted)}
+
+/* faq */
+.faq{max-width:780px;margin:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;padding:0 22px}
+summary{cursor:pointer;font-weight:600;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:14px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:1.4rem;color:var(--plum);line-height:1}
+details[open] summary:after{content:"–"}
+details p{padding:0 0 18px;color:var(--muted)}
+
+/* review */
+.review{border-radius:26px;padding:56px 28px;text-align:center;background:radial-gradient(circle at 20% 0%,#fff3cc,transparent 50%),radial-gradient(circle at 90% 100%,#f3dcf4,transparent 50%),#fff;border:1px solid var(--line)}
+.review .stars{font-size:2rem;color:#f2a900;letter-spacing:6px}
+.review h2{font-size:2rem;margin:8px 0}
+.review p{color:var(--muted);max-width:520px;margin:0 auto 24px}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1.1fr 1fr;gap:26px}
+.card{background:#fff;border-radius:22px;padding:34px;border:1px solid var(--line)}
+.card h3{font-size:1.4rem;font-family:"Playfair Display",serif}
+.card .role{color:var(--muted);font-size:.9rem;margin-bottom:12px}
+.row{display:flex;gap:14px;padding:13px 0;border-bottom:1px dashed var(--line);align-items:flex-start}
+.row .ic{width:40px;height:40px;border-radius:10px;background:var(--cream);display:grid;place-items:center;flex:none}
+.row small{color:var(--muted)}
+.map{border-radius:22px;overflow:hidden;min-height:340px;border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;min-height:340px;border:0}
+
+footer{background:var(--plum-d);color:#cbbccd;padding:56px 0 30px;font-size:.9rem}
+footer .g{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:30px;margin-bottom:30px}
+footer h4{color:#fff;margin-bottom:12px}
+footer a{display:block;padding:3px 0}
+footer a:hover{color:var(--gold)}
+footer .copy{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;text-align:center;font-size:.82rem}
+
+/* floating + mobile bar */
+.fab{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:#1fae54;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+.mbar{display:none}
+.lb{position:fixed;inset:0;background:rgba(10,5,12,.94);display:none;align-items:center;justify-content:center;z-index:100}
+.lb.on{display:flex}
+.lb img{max-height:86vh;max-width:92vw;border-radius:12px}
+.lb button{position:absolute;background:rgba(255,255,255,.12);border:0;color:#fff;width:50px;height:50px;border-radius:50%;font-size:1.6rem;cursor:pointer}
+.lb .x{top:18px;right:18px}.lb .pv{left:18px;top:50%}.lb .nx{right:18px;top:50%}
+.lb .cap{position:absolute;bottom:22px;color:#fff;font-weight:600}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:1000px){
+ .svcs,.finish{grid-template-columns:repeat(3,1fr)}
+ .videos{grid-template-columns:repeat(2,1fr)}
+ .rooms{grid-template-columns:repeat(2,1fr);grid-auto-rows:200px}
+ .trust .wrap{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:760px){
+ section{padding:68px 0}
+ .links,.navcta{display:none}
+ .hero{min-height:560px;height:92vh}
+ .hero .wrap{padding-bottom:50px}
+ .svcs,.finish{grid-template-columns:repeat(2,1fr)}
+ .rooms{grid-auto-rows:170px}
+ .room.big{grid-column:span 2;grid-row:span 1}
+ .room h3{font-size:1.05rem}.room span{font-size:.75rem}.room .t{left:14px;bottom:12px}
+ .svc{padding:16px 10px}.svc .ic{width:44px;height:44px;font-size:1.3rem;margin-bottom:8px}
+ .finish{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+ .fin{flex:0 0 62%;scroll-snap-align:start}
+ .two{grid-template-columns:1fr}
+ .steps{grid-template-columns:1fr 1fr;gap:30px 16px}
+ .steps:before{display:none}
+ .est,.why,.contact{grid-template-columns:1fr}
+ .est .side,.est form{padding:30px 22px}
+ .why .badge{right:10px}
+ .pts{grid-template-columns:1fr}
+ footer .g{grid-template-columns:1fr}
+ .fab{display:none}
+ .mbar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;box-shadow:0 -4px 20px rgba(0,0,0,.12)}
+ .mbar a{padding:12px 4px;text-align:center;font-size:.8rem;font-weight:600;display:flex;flex-direction:column;align-items:center;gap:2px}
+ .mbar a:nth-child(2){background:#1fae54;color:#fff}
+ .mbar a:nth-child(3){background:var(--plum);color:#fff}
+ footer{padding-bottom:90px}
+}
+</style>
+</head>
+<body>
+
+<header id="hdr"><div class="wrap nav">
+  <a class="logo" href="#top">
+    <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 20 20 6l16 14v14H4z" fill="#6d2271"/><path d="M14 34V24h12v10" fill="#d9a521"/><path d="M2 21 20 5l18 16" stroke="#d9a521" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+    <span>OASIS<small>INFRA & INTERIORS</small></span>
+  </a>
+  <nav class="links"><a href="#rooms">Designs</a><a href="#work">Projects</a><a href="#videos">Videos</a><a href="#process">How it works</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+  <a class="btn btn-gold navcta" href="#estimate">Free Estimate</a>
+</div></header>
+
+<section class="hero" id="top" style="padding:0">
+  <div class="slide on" style="background-image:url(img/10.jpg)"></div>
+  <div class="slide" style="background-image:url(img/8.jpg)"></div>
+  <div class="slide" style="background-image:url(img/6.jpg)"></div>
+  <div class="slide" style="background-image:url(img/1.jpg)"></div>
+  <div class="wrap">
+    <span class="eyebrow">Interior designers · Tirupati</span>
+    <h1>Homes you'll <em>love</em> coming back to.</h1>
+    <p>Modular kitchens, TV units, wardrobes, ceilings and more. One trusted local team takes care of everything, from design to handover.</p>
+    <div class="cta">
+      <a class="btn btn-gold" href="#estimate">Get Free Estimate →</a>
+      <a class="btn btn-ghost" href="#work">View Our Projects</a>
+    </div>
+    <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<div class="trust"><div class="wrap">
+  <div><span class="ic">🏠</span><span><b>End-to-end</b>Design to handover</span></div>
+  <div><span class="ic">📐</span><span><b>Free site visit</b>Measure & consult</span></div>
+  <div><span class="ic">🧰</span><span><b>10+ services</b>One team for all</span></div>
+  <div><span class="ic">👨‍💼</span><span><b>MD on site</b>Personal quality check</span></div>
+</div></div>
+
+<section id="rooms"><div class="wrap">
+  <div class="h reveal"><span class="eyebrow">Design ideas</span><h2>Explore designs by room</h2><p>Find ideas for every part of your home. Tap a room to see our work for it.</p></div>
+  <div class="rooms reveal">
+    <a class="room big" data-go="tv"><img src="img/10.jpg" alt="Living room TV unit"><div class="t"><h3>Living Room & TV Units</h3><span>Marble walls · Louvers · Display units</span></div></a>
+    <a class="room" data-go="kitchen"><img src="img/6.jpg" alt="Modular kitchen"><div class="t"><h3>Modular Kitchens</h3><span>Acrylic · Laminate</span></div></a>
+    <a class="room" data-go="bedroom"><img src="img/3.jpg" alt="Wardrobe"><div class="t"><h3>Wardrobes</h3><span>With lofts</span></div></a>
+    <a class="room" data-go="bedroom"><img src="img/1.jpg" alt="Bedroom"><div class="t"><h3>Bedrooms</h3><span>Beds · Back panels</span></div></a>
+    <a class="room" data-go="ceiling"><img src="img/14.jpg" alt="False ceiling"><div class="t"><h3>False Ceilings</h3><span>POP · PVC · Lights</span></div></a>
+  </div>
+</div></section>
+
+<section style="background:#fff" id="services"><div class="wrap">
+  <div class="h reveal"><span class="eyebrow">Our services</span><h2>Everything under one roof</h2><p>No need to deal with separate carpenters, painters and ceiling workers. We coordinate everything.</p></div>
+  <div class="svcs reveal">
+    <div class="svc"><div class="ic">🍳</div><h3>Modular Kitchen</h3><p>Smart storage & finishes</p></div>
+    <div class="svc"><div class="ic">📺</div><h3>TV Unit Designs</h3><p>Feature walls & units</p></div>
+    <div class="svc"><div class="ic">🚪</div><h3>Wardrobes</h3><p>Full-height with lofts</p></div>
+    <div class="svc"><div class="ic">🍽️</div><h3>Crockery Units</h3><p>Display & partitions</p></div>
+    <div class="svc"><div class="ic">🪟</div><h3>Glass Works</h3><p>Shutters & partitions</p></div>
+    <div class="svc"><div class="ic">💡</div><h3>Ceiling (POP)</h3><p>Cove lights & designs</p></div>
+    <div class="svc"><div class="ic">🪵</div><h3>Wooden Flooring</h3><p>Warm & elegant</p></div>
+    <div class="svc"><div class="ic">💼</div><h3>Office Workstations</h3><p>Practical workspaces</p></div>
+    <div class="svc"><div class="ic">🏗️</div><h3>Civil Works</h3><p>Renovation & more</p></div>
+    <div class="svc"><div class="ic">🛍️</div><h3>Showroom Design</h3><p>Retail interiors</p></div>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <div class="h reveal"><span class="eyebrow">Portfolio</span><h2>Our recent projects</h2><p>Real homes we have done. Tap a photo to see it full screen.</p></div>
+  <div class="filters" id="filters">
+    <button class="on" data-f="all">All</button><button data-f="tv">Living & TV</button><button data-f="kitchen">Kitchens</button><button data-f="bedroom">Bedrooms</button><button data-f="ceiling">Ceilings</button>
+  </div>
+  <div class="gallery" id="gallery">
+    <figure data-c="tv"><img loading="lazy" src="img/10.jpg" alt=""><figcaption>Marble-finish TV wall</figcaption></figure>
+    <figure data-c="kitchen"><img loading="lazy" src="img/6.jpg" alt=""><figcaption>Glossy island kitchen</figcaption></figure>
+    <figure data-c="bedroom"><img loading="lazy" src="img/3.jpg" alt=""><figcaption>Wardrobe with loft</figcaption></figure>
+    <figure data-c="ceiling"><img loading="lazy" src="img/14.jpg" alt=""><figcaption>Spiral cove ceiling</figcaption></figure>
+    <figure data-c="tv"><img loading="lazy" src="img/8.jpg" alt=""><figcaption>Wooden louver TV unit</figcaption></figure>
+    <figure data-c="bedroom"><img loading="lazy" src="img/1.jpg" alt=""><figcaption>Bed with lit headboard</figcaption></figure>
+    <figure data-c="tv"><img loading="lazy" src="img/2.jpg" alt=""><figcaption>Partition & display</figcaption></figure>
+    <figure data-c="kitchen"><img loading="lazy" src="img/15.jpg" alt=""><figcaption>Acrylic kitchen</figcaption></figure>
+    <figure data-c="ceiling"><img loading="lazy" src="img/9.jpg" alt=""><figcaption>PVC wood ceiling</figcaption></figure>
+    <figure data-c="tv"><img loading="lazy" src="img/7.jpg" alt=""><figcaption>Wood & stone TV unit</figcaption></figure>
+    <figure data-c="tv"><img loading="lazy" src="img/12.jpg" alt=""><figcaption>Living room makeover</figcaption></figure>
+    <figure data-c="ceiling"><img loading="lazy" src="img/16.jpg" alt=""><figcaption>RGB light ceiling</figcaption></figure>
+    <figure data-c="tv"><img loading="lazy" src="img/5.jpg" alt=""><figcaption>White marble TV unit</figcaption></figure>
+    <figure data-c="bedroom"><img loading="lazy" src="img/13.jpg" alt=""><figcaption>Bedroom wall panel</figcaption></figure>
+    <figure data-c="kitchen"><img loading="lazy" src="img/11.jpg" alt=""><figcaption>Kitchen quality check</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="dark" id="videos"><div class="wrap">
+  <div class="h reveal"><span class="eyebrow">Video tours</span><h2>Walk through our finished homes</h2><p>See the finish and detail up close. Tap to play.</p></div>
+  <div class="videos reveal">
+    <div class="vcard" data-v="vid/v1.mp4"><img src="vid/p1.jpg" alt=""><div class="play"><b>▶</b></div><span class="lbl">Home tour 1</span></div>
+    <div class="vcard" data-v="vid/v2.mp4"><img src="vid/p2.jpg" alt=""><div class="play"><b>▶</b></div><span class="lbl">Home tour 2</span></div>
+    <div class="vcard" data-v="vid/v3.mp4"><img src="vid/p3.jpg" alt=""><div class="play"><b>▶</b></div><span class="lbl">Home tour 3</span></div>
+    <div class="vcard" data-v="vid/v4.mp4"><img src="vid/p4.jpg" alt=""><div class="play"><b>▶</b></div><span class="lbl">Home tour 4</span></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="h reveal"><span class="eyebrow">Materials & finishes</span><h2>Choose the look you love</h2><p>We will show you samples at the site visit, so you can see and touch them before you decide.</p></div>
+  <div class="finish reveal">
+    <div class="fin"><div class="sw" style="background:linear-gradient(135deg,#3fc1c9,#1a8f98)"></div><div><h3>High-gloss Acrylic</h3><p>Mirror shine, easy to clean</p></div></div>
+    <div class="fin"><div class="sw" style="background:url(img/10.jpg) 40% 40%/300%"></div><div><h3>Marble-look Sheets</h3><p>Luxury look, lower cost</p></div></div>
+    <div class="fin"><div class="sw" style="background:url(img/8.jpg) 30% 30%/260%"></div><div><h3>Wood Laminates</h3><p>Warm, natural grain</p></div></div>
+    <div class="fin"><div class="sw" style="background:url(img/9.jpg) 50% 45%/220%"></div><div><h3>PVC Panels</h3><p>Water-resistant ceilings</p></div></div>
+    <div class="fin"><div class="sw" style="background:url(img/10.jpg) 50% 0%/170%"></div><div><h3>CNC Jaali Cut</h3><p>Designer ceiling patterns</p></div></div>
+  </div>
+</div></section>
+
+<section style="background:#fff" id="process"><div class="wrap">
+  <div class="h reveal"><span class="eyebrow">How it works</span><h2>Your dream home in 4 easy steps</h2><p>Clear and simple at every stage, with no surprises.</p></div>
+  <div class="steps reveal">
+    <div class="step"><div class="n">1</div><h3>Call or WhatsApp</h3><p>Tell us what you need, whether it's one room or the whole home.</p></div>
+    <div class="step"><div class="n">2</div><h3>Free Site Visit</h3><p>We measure, listen to your ideas and show you material samples.</p></div>
+    <div class="step"><div class="n">3</div><h3>Design & Quote</h3><p>You get the design with a clear, itemised quotation.</p></div>
+    <div class="step"><div class="n">4</div><h3>Build & Handover</h3><p>We build it on schedule, with quality checks at every stage.</p></div>
+  </div>
+</div></section>
+
+<section id="estimate"><div class="wrap">
+  <div class="est reveal">
+    <div class="side">
+      <span class="eyebrow">Free estimate</span>
+      <h2>Tell us about your home. We'll call you back.</h2>
+      <p style="opacity:.85">Answer 3 quick questions. Your details go straight to our MD on WhatsApp.</p>
+      <ul><li>No charge for site visit</li><li>Samples shown at your home</li><li>Clear quotation, no hidden cost</li></ul>
+    </div>
+    <form id="ef" novalidate>
+      <div class="q"><label>1. Home type</label><div class="chips">
+        <input type="radio" name="bhk" id="b1" value="1 BHK"><label for="b1">1 BHK</label>
+        <input type="radio" name="bhk" id="b2" value="2 BHK" checked><label for="b2">2 BHK</label>
+        <input type="radio" name="bhk" id="b3" value="3 BHK"><label for="b3">3 BHK</label>
+        <input type="radio" name="bhk" id="b4" value="Villa / Independent house"><label for="b4">Villa / House</label>
+        <input type="radio" name="bhk" id="b5" value="Office / Shop"><label for="b5">Office / Shop</label>
+      </div></div>
+      <div class="q"><label>2. What do you need? (choose any)</label><div class="chips">
+        <input type="checkbox" name="need" id="n1" value="Kitchen"><label for="n1">Kitchen</label>
+        <input type="checkbox" name="need" id="n2" value="TV unit"><label for="n2">TV unit</label>
+        <input type="checkbox" name="need" id="n3" value="Wardrobes"><label for="n3">Wardrobes</label>
+        <input type="checkbox" name="need" id="n4" value="Ceiling"><label for="n4">Ceiling</label>
+        <input type="checkbox" name="need" id="n5" value="Flooring"><label for="n5">Flooring</label>
+        <input type="checkbox" name="need" id="n6" value="Full home"><label for="n6">Full home</label>
+      </div></div>
+      <div class="q"><label>3. Your details</label>
+        <div class="two"><input type="text" id="nm" placeholder="Your name" required><input type="text" id="ar" placeholder="Area, e.g. Tiruchanoor"></div>
+      </div>
+      <button class="btn btn-wa" type="submit">💬 Send on WhatsApp</button>
+      <p class="note" id="msg">We usually reply the same day.</p>
+    </form>
+  </div>
+</div></section>
+
+<section style="background:#fff"><div class="wrap why">
+  <div class="pic reveal"><img src="img/12.jpg" alt="Oasis team at a finished living room"><div class="badge">Since 2019<small>Serving Tirupati</small></div></div>
+  <div class="reveal">
+    <span class="eyebrow" style="color:var(--plum)">Why Oasis</span>
+    <h2>A local team that cares about every detail</h2>
+    <p style="color:var(--muted)">Our Managing Director, P. Mohan, visits sites himself, so the work is done properly and you always have someone to talk to.</p>
+    <div class="pts">
+      <div class="pt"><b>One point of contact</b><span>Carpentry, ceiling, glass and civil work, all from us</span></div>
+      <div class="pt"><b>Premium finishes</b><span>Acrylic, marble sheets, laminates, PVC</span></div>
+      <div class="pt"><b>Transparent pricing</b><span>Itemised quote, no hidden charges</span></div>
+      <div class="pt"><b>After-service</b><span>We are close by when you need us</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="h reveal"><span class="eyebrow">FAQ</span><h2>Questions customers ask us</h2></div>
+  <div class="faq reveal">
+    <details open><summary>Do you charge for the site visit?</summary><p>No. We visit your home, take measurements and discuss your ideas for free.</p></details>
+    <details><summary>Can you do only one item, like a kitchen or a TV unit?</summary><p>Yes. We take up single items as well as full-home interiors.</p></details>
+    <details><summary>Which areas do you serve?</summary><p>We are based in Balaji Colony, Tirupati and work across Tirupati and nearby areas. Call us to check your location.</p></details>
+    <details><summary>Can I see material samples before deciding?</summary><p>Yes. We bring samples of laminates, acrylic, marble-look sheets and ceiling options so you can choose in person.</p></details>
+    <details><summary>How long does a project take?</summary><p>It depends on the size of the work. We give you a timeline with the quotation and keep you updated.</p></details>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="review reveal">
+    <div class="stars">★★★★★</div>
+    <h2>Happy with your new home?</h2>
+    <p>Your review helps other families in Tirupati find us. It takes less than a minute.</p>
+    <a class="btn btn-plum" href="https://g.page/r/Ccw2wcwMs3DFEBM/review" target="_blank" rel="noopener">⭐ Write a Google Review</a>
+  </div>
+</div></section>
+
+<section style="background:#fff" id="contact"><div class="wrap">
+  <div class="h reveal"><span class="eyebrow">Visit or call</span><h2>Let's talk about your home</h2></div>
+  <div class="contact reveal">
+    <div class="card">
+      <h3>P. Mohan</h3><div class="role">Managing Director, Oasis Infra & Interiors</div>
+      <a class="row" href="tel:+919494598498"><span class="ic">📞</span><span><b>+91 94945 98498</b><br><small>Call / WhatsApp</small></span></a>
+      <a class="row" href="mailto:Oasisinfra2019@gmail.com"><span class="ic">✉️</span><span><b>Oasisinfra2019@gmail.com</b><br><small>Email</small></span></a>
+      <div class="row"><span class="ic">📍</span><span><b>#1-5-531, Opp. Andhra Bank, Balaji Colony</b><br><small>Tirupati – 517 501, Chittoor Dist, AP</small></span></div>
+      <div class="cta" style="margin-top:22px">
+        <a class="btn btn-wa" href="https://wa.me/919494598498?text=Hi%20Oasis%20Interiors%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener">💬 WhatsApp</a>
+        <a class="btn btn-plum" href="https://www.google.com/maps/search/?api=1&query=Oasis+Infra+%26+Interiors+Balaji+Colony+Tirupati" target="_blank" rel="noopener">🗺️ Directions</a>
+      </div>
+    </div>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Oasis+Infra+%26+Interiors+Balaji+Colony+Tirupati" target="_blank" rel="noopener" style="display:flex;flex-direction:column;justify-content:flex-end;padding:28px;color:#fff;background:linear-gradient(180deg,rgba(42,13,44,.2),rgba(42,13,44,.9)),url(img/7.jpg) center/cover">
+      <span style="font-size:2.4rem">📍</span><b style="font-size:1.3rem;font-family:'Playfair Display',serif">Visit our office</b><span style="opacity:.9">Opp. Andhra Bank, Balaji Colony, Tirupati</span><span class="btn btn-gold" style="margin-top:16px;align-self:flex-start">Open in Google Maps →</span></a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="g">
+    <div><h4>OASIS INFRA & INTERIORS</h4><p>Home and commercial interiors in Tirupati: modular kitchens, TV units, wardrobes, ceilings, flooring, glass and civil works.</p></div>
+    <div><h4>Explore</h4><a href="#rooms">Designs</a><a href="#work">Projects</a><a href="#videos">Video tours</a><a href="#faq">FAQ</a></div>
+    <div><h4>Contact</h4><a href="tel:+919494598498">+91 94945 98498</a><a href="mailto:Oasisinfra2019@gmail.com">Oasisinfra2019@gmail.com</a><a href="https://g.page/r/Ccw2wcwMs3DFEBM/review" target="_blank" rel="noopener">Google Reviews</a></div>
+  </div>
+  <div class="copy">© <span id="yr"></span> Oasis Infra & Interiors, Tirupati</div>
+</div></footer>
+
+<a class="fab" href="https://wa.me/919494598498" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .3-3.4-.7-2.8-1.2-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.2.6.4 0 .1 0 .7-.3 1.3z"/></svg></a>
+<nav class="mbar">
+  <a href="tel:+919494598498">📞<span>Call</span></a>
+  <a href="https://wa.me/919494598498" target="_blank" rel="noopener">💬<span>WhatsApp</span></a>
+  <a href="#estimate">📝<span>Free Quote</span></a>
+</nav>
+
+<div class="lb" id="lb"><button class="x" aria-label="Close">×</button><button class="pv" aria-label="Previous">‹</button><img alt=""><button class="nx" aria-label="Next">›</button><div class="cap"></div></div>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+// header
+const hdr=document.getElementById('hdr');
+const onS=()=>hdr.classList.toggle('solid',scrollY>40);addEventListener('scroll',onS);onS();
+// hero slider
+const sl=[...document.querySelectorAll('.slide')],dt=[...document.querySelectorAll('#dots i')];let si=0,timer;
+function show(i){sl[si].classList.remove('on');dt[si].classList.remove('on');si=i;sl[si].classList.add('on');dt[si].classList.add('on')}
+function auto(){clearInterval(timer);timer=setInterval(()=>show((si+1)%sl.length),5000)}
+dt.forEach((d,i)=>d.onclick=()=>{show(i);auto()});auto();
+// filters
+const figs=[...document.querySelectorAll('#gallery figure')];
+function filt(f){document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x.dataset.f===f));figs.forEach(g=>g.style.display=(f==='all'||g.dataset.c===f)?'':'none')}
+document.getElementById('filters').onclick=e=>{const b=e.target.closest('button');if(b)filt(b.dataset.f)};
+document.querySelectorAll('.room').forEach(r=>r.onclick=()=>{filt(r.dataset.go);document.getElementById('work').scrollIntoView()});
+// lightbox
+const lb=document.getElementById('lb'),li=lb.querySelector('img'),cap=lb.querySelector('.cap');let cur=0;
+const vis=()=>figs.filter(f=>f.style.display!=='none');
+function open(i){const v=vis();cur=(i+v.length)%v.length;li.src=v[cur].querySelector('img').src;cap.textContent=v[cur].querySelector('figcaption').textContent;lb.classList.add('on')}
+figs.forEach(f=>f.onclick=()=>open(vis().indexOf(f)));
+lb.querySelector('.pv').onclick=e=>{e.stopPropagation();open(cur-1)};
+lb.querySelector('.nx').onclick=e=>{e.stopPropagation();open(cur+1)};
+lb.onclick=e=>{if(e.target===lb||e.target.classList.contains('x'))lb.classList.remove('on')};
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')open(cur-1);if(e.key==='ArrowRight')open(cur+1)});
+// videos
+document.querySelectorAll('.vcard').forEach(c=>c.onclick=()=>{if(c.querySelector('video'))return;c.innerHTML=`<video src="${c.dataset.v}" controls autoplay playsinline></video>`});
+// estimate form
+document.getElementById('ef').onsubmit=e=>{
+  e.preventDefault();const nm=document.getElementById('nm'),msg=document.getElementById('msg');
+  if(!nm.value.trim()){nm.focus();nm.style.borderColor='#c0392b';msg.textContent='Please enter your name.';msg.style.color='#c0392b';return}
+  const bhk=document.querySelector('[name=bhk]:checked').value;
+  const needs=[...document.querySelectorAll('[name=need]:checked')].map(x=>x.value).join(', ')||'Not sure yet';
+  const t=`Hi Oasis Interiors, I'd like a free estimate.\nName: ${nm.value.trim()}\nArea: ${document.getElementById('ar').value.trim()||'-'}\nHome: ${bhk}\nNeed: ${needs}`;
+  window.open('https://wa.me/919494598498?text='+encodeURIComponent(t),'_blank');
+  msg.textContent='Opening WhatsApp…';msg.style.color='';
+};
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
